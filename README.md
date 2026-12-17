@@ -16,7 +16,7 @@ I combine the quantitative rigor and process optimization mindset of a Chemical 
 - **Programming & Analysis:** Python (Pandas, NumPy, Matplotlib)
 - **Spreadsheets & Visualization:** Microsoft Excel, Power BI
 
-**Engineering & Statistical Tools**
+**Engineering Tools**
 - MATLAB, Aspen Plus
 
 ---
