@@ -33,6 +33,3 @@ I am actively building hands-on case studies to showcase on this profile. Upcomi
 
 - 💼 **LinkedIn:** [linkedin.com/in/ghosh-sanghita](https://linkedin.com)
 - 📧 **Email:** sanghitag907@gmail.com
-
-- 💼 **LinkedIn:** [linkedin.com/in/ghosh-sanghita](https://linkedin.com)
-- 📧 **Email:** sanghitag907@gmail.com
